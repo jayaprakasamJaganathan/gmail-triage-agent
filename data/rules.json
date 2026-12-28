@@ -1,0 +1,22 @@
+{
+  "vip_senders": [],
+  "protected_domains": [
+    "gov",
+    "edu"
+  ],
+  "protected_keywords": [
+    "invoice",
+    "receipt",
+    "security alert",
+    "verification code",
+    "password reset",
+    "tax",
+    "statement"
+  ],
+  "auto_trash_labels": [
+    "SPAM",
+    "CATEGORY_PROMOTIONS",
+    "CATEGORY_SOCIAL"
+  ],
+  "blocked_domains": []
+}
